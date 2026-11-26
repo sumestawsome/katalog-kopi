@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Sora', sans-serif;
+  }
+
+  /* MANDATORY: Zero Border-Radius across the entire application */
+  *,
+  *::before,
+  *::after {
+    border-radius: 0px !important;
+  }
+
+  html,
+  body {
+    font-family: 'Sora', sans-serif;
+    background-color: #f5f5f4;
+    color: #1c1917;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Custom sharp scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f5f5f4;
+}
+::-webkit-scrollbar-thumb {
+  background: #a8a29e;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #78716c;
+}
